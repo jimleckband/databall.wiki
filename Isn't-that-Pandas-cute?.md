@@ -3,11 +3,15 @@ I've got pandas on my system now. My situation right now is that I have a couple
 In my previous challenge, I used the csv module to read the data files. Now I need to replicate that with pandas:
 
 `import pandas as pd`
+
 `import os`
+
 `os.chdir(.../...)`
 
 `teams = pd.read_csv('teams.csv')`
+
 `teams.loc[0:10,['name','nickname']] <- Print out the first 11 names and nicknames of teams.csv`
+
 `            name    nickname`
 `0       New York       Jacks`
 `1   Philadelphia   Sun Kings`
@@ -24,7 +28,9 @@ In my previous challenge, I used the csv module to read the data files. Now I ne
 Cool! I assume I know how to do that with players.csv:
 
 `players = pd.read_csv('players.csv')`
+
 `players.loc[0:10,['first_name','last_name']]`
+
    `first_name  last_name`
 `0      Gerald   Thompson`
 `1      Ronald    Shelton`
