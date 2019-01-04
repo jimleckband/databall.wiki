@@ -46,3 +46,26 @@ Cool! I assume I know how to do that with players.csv:
 
 Now to print out the players names and their teams - or better yet create a dataframe (that is what "pd" is) that has them. 
 
+`player_teams = pd.merge(players, teams, left_on='team_id', right_on='team_id')`
+
+This is an inner join where I only get players that have team ids. Which is fine for this case. There are players that don't have teams - they are free agents or retired. I'm not considering them for now.
+
+Let's see what this looks like:
+
+`player_teams.loc[0:10,['first_name','last_name','name','nickname']]`
+
+   first_name last_name          name nickname
+0       Jorge     Gomez  Wakefield HS     Owls
+1         Dan    Graham  Wakefield HS     Owls
+2      Martin     Ortiz  Wakefield HS     Owls
+3      Lonnie     Young  Wakefield HS     Owls
+4        Mike   Wheeler  Wakefield HS     Owls
+5       Tomas     Lopez  Wakefield HS     Owls
+6       Steve   Randall  Wakefield HS     Owls
+7       Peter  Andersen  Wakefield HS     Owls
+8        Jack  McCarthy  Wakefield HS     Owls
+9       Henry    Thomas  Wakefield HS     Owls
+10       Cris    Flores  Wakefield HS     Owls
+
+
+
