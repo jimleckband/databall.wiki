@@ -67,5 +67,7 @@ Let's see what this looks like:
 `9       Henry    Thomas  Wakefield HS     Owls`
 `10       Cris    Flores  Wakefield HS     Owls`
 
+I assume that an artifact of the join is that I can't control how the players come out. How can I sort them by last name?
+
 
 
