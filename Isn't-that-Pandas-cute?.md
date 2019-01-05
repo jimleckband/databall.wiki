@@ -73,7 +73,7 @@ I assume that an artifact of the join is that I can't control how the players co
 
 `print player_sort[['first_name','last_name']]`
 
-     `first_name    last_name`
+`     first_name    last_name`
 
 `3613      Trent       Abbott`
 
