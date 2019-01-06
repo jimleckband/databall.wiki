@@ -23,10 +23,25 @@ Now to create a calculated column of batting average:
 
 `player_avg['avg']=player_avg['h']/player_avg['ab']`
 
-This is power of an iterative program like Python - I know that there will be cases where a player will have no atbats, thereby creating a divide-by-zero situation. The beauty is that we can fix it after the fact (but first I need the numpy module:
+This is power of an iterative program like Python - I know that there will be cases where a player will have no atbats, thereby creating a divide-by-zero situation. The beauty is that we can fix it after the fact (but first I need the numpy module):
 
 `import numpy as np`
 
+Then using _loc_ function I can isolate the rows in the dataframe that have divide by zero (`NaN` not a number) errors and set them to zero. The _loc_ function is essentially a locator function in my first glance at it.
+
+`player_avg.loc[ np.isnan(player_avg['avg']), 'avg' ] = 0.0`
+
+This gives:
+
+`      first_name   last_name  year          name       nickname   h   ab  split_id       avg`
+
+`0         Martin       Ortiz  1914  Wakefield HS           Owls   1   19         1  0.052632`
+
+`4         Lonnie       Young  1914  Wakefield HS           Owls  38  113         1  0.336283`
+
+`37          Jack     Stevens  1914  Wakefield HS           Owls   0    0         1  0.000000`
+
+Lonnie Young is batting pretty good for Wakefield, but Martin Ortiz needs a few sessions in the batting cage. 
 
 
 
