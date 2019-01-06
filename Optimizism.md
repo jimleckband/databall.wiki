@@ -49,5 +49,11 @@ To see the summarized results just call the summary function:
 
 `model.summary()`
 
+I won't reproduce the results (there is a ton of information on the model and the characteristics of the fit.) The main thing is to notice if there is a correlation. This is done through the R^2 correlation coefficient. Our result is
+
+`R^2 = 0.886`
+
+So there is a sizable correlation to the question of whether wins goes up with hits!
+
 
 
