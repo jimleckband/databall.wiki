@@ -49,32 +49,5 @@ To see the summarized results just call the summary function:
 
 `model.summary()`
 
-class 'statsmodels.iolib.summary.Summary'
-                            OLS Regression Results                            
-==============================================================================
-Dep. Variable:                      w   R-squared:                       0.886
-Model:                            OLS   Adj. R-squared:                  0.886
-Method:                 Least Squares   F-statistic:                 3.611e+04
-Date:                Sun, 06 Jan 2019   Prob (F-statistic):               0.00
-Time:                        15:24:01   Log-Likelihood:                -16516.
-No. Observations:                4666   AIC:                         3.304e+04
-Df Residuals:                    4664   BIC:                         3.305e+04
-Df Model:                           1                                         
-Covariance Type:            nonrobust                                         
-==============================================================================
-                 coef    std err          t      P>|t|      [0.025      0.975]
-------------------------------------------------------------------------------
-const          1.6676      0.273      6.114      0.000       1.133       2.202
-h              0.0547      0.000    190.021      0.000       0.054       0.055
-==============================================================================
-Omnibus:                       38.443   Durbin-Watson:                   0.958
-Prob(Omnibus):                  0.000   Jarque-Bera (JB):               59.967
-Skew:                           0.021   Prob(JB):                     9.51e-14
-Kurtosis:                       3.554   Cond. No.                     2.12e+03
-==============================================================================
 
-Warnings:
-[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
-[2] The condition number is large, 2.12e+03. This might indicate that there are
-strong multicollinearity or other numerical problems.
 
