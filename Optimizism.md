@@ -49,7 +49,7 @@ To see the summarized results just call the summary function:
 
 `model.summary()`
 
-<class 'statsmodels.iolib.summary.Summary'
+class 'statsmodels.iolib.summary.Summary'
                             OLS Regression Results                            
 ==============================================================================
 Dep. Variable:                      w   R-squared:                       0.886
@@ -76,5 +76,5 @@ Kurtosis:                       3.554   Cond. No.                     2.12e+03
 Warnings:
 [1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
 [2] The condition number is large, 2.12e+03. This might indicate that there are
-strong multicollinearity or other numerical problems.>
+strong multicollinearity or other numerical problems.
 
