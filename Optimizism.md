@@ -53,7 +53,9 @@ I won't reproduce the results (there is a ton of information on the model and th
 
 `R^2 = 0.886`
 
-So there is a sizable correlation to the question of whether wins goes up with hits!
+So there is a sizable correlation to the question of whether wins goes up with hits! This algorithm can be extended to multiple variables just by modifying the initial vector X:
 
+`X = team_stats[['h','k','d','t','hr','sb','cs','bb']]`
 
+Here I extended the vector to strikeouts, doubles, triples, homeruns, stolen bases, caught stealing and walks. As expected, I got a better correlation a R^2 of 0.98. The unexpected finding was that the coefficient for strikeouts was positive - the more strikeouts the more wins! One hypothesis for this is that strikeouts could be correlated themselves with another variable - say, homeruns, which have a stronger effect. Some teams put with a slugger striking out over 100 times a season if they can get 40 to 50 homeruns out of them. 
 
