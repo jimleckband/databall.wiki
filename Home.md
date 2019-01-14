@@ -6,4 +6,4 @@ Essentially, OOTP uses baseball players possessing basic abilities the game play
 
 Like any real world situation, this will be an iterative process - I'll run simulations (seasons) and then use those results to fine tune the models. In the process I hope to touch on just about everything data science is about and have a ball doing it. Hence DataBall!
 
-I'll start it with introducing myself to python: [Throw Out the First Pitch!](https://github.com/jimleckband/databall/wiki/01.-First-Baby-Step)
+First step - we need some data: [Throw Out the First Pitch!](https://github.com/jimleckband/databall/wiki/01.-First-Baby-Step)
